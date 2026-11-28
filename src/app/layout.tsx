@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import AhiruAnalytics from "./AhiruAnalytics";
 import type { Metadata } from 'next';
 import './globals.css';
 import '../App.css';
@@ -16,6 +18,7 @@ export default function RootLayout({
     <html lang="en">
       <body>
         <div id="root">{children}</div>
+        <Suspense fallback={null}><AhiruAnalytics /></Suspense>
       </body>
     </html>
   );
